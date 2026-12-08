@@ -2,7 +2,7 @@ build:
   version: "1.0"
 
 cards:
-  message: "Welcome to PeopleBank cards related prod APIs - Mofified - Bus Added with RabbitMQ"
+  message: "Welcome to PeopleBank cards related prod APIs - Mofified - Bus Added with RabbitMQ - 2"
   contactDetails:
     name: "William - Product Owner"
     email: "william@peoplebank.com"
