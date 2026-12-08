@@ -2,7 +2,7 @@ build:
   version: "9.0"
 
 loans:
-  message: "Welcome to PeopleBank loans related prod APIs - Mofified - Bus Added with RabbitMQ"
+  message: "Welcome to PeopleBank loans related prod APIs - Mofified - Bus Added with RabbitMQ - 2"
   contactDetails:
     name: "William - Product Owner"
     email: "william@peoplebank.com"
